@@ -29,3 +29,12 @@ jobs:
 
       - name: Build project
         run: npm run build
+      
+      - name: create artifacts
+        uses: actions/upload-artifact@v3
+        with:
+          name: build-artifacts
+          path: Desktop\
+          retention-days: 5
+
+
