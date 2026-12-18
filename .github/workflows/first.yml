@@ -31,10 +31,10 @@ jobs:
         run: npm run build
       
       - name: create artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: build-artifacts
-          path: Desktop\
+          path: dist\
           retention-days: 5
 
 
